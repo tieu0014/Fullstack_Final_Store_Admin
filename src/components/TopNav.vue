@@ -2,7 +2,7 @@
   <nav>
     <div class="logo">
       <a href="/">
-        <img src="/algonquin-pet-store.png" alt="Algonquin Pet Store Logo">
+        <img src="/Best_Buy_Logo.svg" alt="Best Buy Logo">
       </a>
       Admin Portal
     </div>
